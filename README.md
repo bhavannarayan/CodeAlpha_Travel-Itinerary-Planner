@@ -1,1 +1,1 @@
-# CodeAlpha_Travel-Itinerary-Plann
+# CodeAlpha_Travel-Itinerary-Planner
